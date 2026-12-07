@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050a1a">
+<title>Portfolio &amp; Case Studies — Donvik Tech</title>
+<meta name="description" content="Case studies of web, mobile, cloud and AI projects delivered by Donvik Tech for retail, logistics, healthcare, education and fintech clients.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="portfolio">
+<div id="header"></div>
+<main>
+  <section class="page-hero">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Portfolio</nav>
+      <h1 class="reveal">Work we’re proud of.</h1>
+      <p class="reveal">Real problems, the software we built to solve them, and the numbers that moved afterwards.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="sr-only">Featured case studies</h2>
+      <article class="case-feature reveal">
+        <div class="media"><img src="assets/img/retail.jpg" alt="Shop counter with a tablet point-of-sale and a customer paying by phone" width="1000" height="667"></div>
+        <div class="case-body">
+          <small>Retail · Web + POS · 16 weeks</small>
+          <h3>One system for billing, stock and online orders across 14 stores</h3>
+          <p><strong style="color:var(--silver)">Problem:</strong> stock, billing and the online shop were three disconnected tools, so items sold online were often already gone in store.</p>
+          <p style="margin-top:.6rem"><strong style="color:var(--silver)">What we built:</strong> a Next.js storefront, a tablet POS and a shared inventory service that syncs every sale in real time.</p>
+          <ul class="tags"><li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>Razorpay</li><li>AWS</li></ul>
+          <div class="results"><div><strong>14</strong><span>stores live</span></div><div><strong>0.8s</strong><span>page load, from 2.1s</span></div><div><strong>−40%</strong><span>stock mismatches</span></div></div>
+        </div>
+      </article>
+      <article class="case-feature reveal">
+        <div class="media"><img src="assets/img/ai.jpg" alt="Abstract visual representing artificial intelligence" width="1000" height="667" loading="lazy"></div>
+        <div class="case-body">
+          <small>Fintech · AI automation · 10 weeks</small>
+          <h3>Invoice extraction that cut manual data entry by 80%</h3>
+          <p><strong style="color:var(--silver)">Problem:</strong> an accounts team was typing thousands of supplier invoices into their ERP every month.</p>
+          <p style="margin-top:.6rem"><strong style="color:var(--silver)">What we built:</strong> an AI pipeline that reads PDF and scanned invoices, checks totals and GST numbers, and pushes clean entries into the ERP for one-click approval.</p>
+          <ul class="tags"><li>Python</li><li>OpenAI</li><li>OCR</li><li>FastAPI</li><li>Azure</li></ul>
+          <div class="results"><div><strong>−80%</strong><span>manual entry</span></div><div><strong>96%</strong><span>field accuracy</span></div><div><strong>3 min</strong><span>per batch, from 2 hrs</span></div></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="section-head reveal"><h2>More projects</h2><p>14 projects across 12 industries. Filter by the kind of work you’re interested in.</p></div>
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="web" aria-pressed="false">Web</button>
+        <button class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
+        <button class="filter" data-filter="ai" aria-pressed="false">AI</button>
+        <button class="filter" data-filter="cloud" aria-pressed="false">Cloud</button>
+      </div>
+      <div class="work-grid">
+        <article class="work reveal" data-cat="mobile"><div class="work-img"><img src="assets/img/logistics.jpg" alt="Warehouse with racks of yellow bins and parcels" loading="lazy"></div><div class="work-body"><small>Logistics · Mobile</small><h3>Driver &amp; dispatch app</h3><p>Live GPS tracking, route lists and photo proof-of-delivery for 300+ drivers. Failed deliveries fell 22%.</p><ul class="tags"><li>Flutter</li><li>Firebase</li><li>Google Maps</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>Dispatchers were calling drivers one by one to find out where parcels were, and customers had no delivery updates.</p><h4>Solution</h4><p>A Flutter driver app with optimised route lists, offline mode for poor coverage areas, and photo plus signature proof-of-delivery. A web dashboard shows every vehicle live and texts customers an ETA.</p><h4>Results</h4><ul class="case-results"><li>−22% failed deliveries</li><li>−65% calls to dispatch</li><li>300+ drivers onboarded in 3 weeks</li></ul></details></div></article>
+        <article class="work reveal" data-cat="cloud"><div class="work-img"><img src="assets/img/health.jpg" alt="Doctor reviewing patient information on a tablet" loading="lazy"></div><div class="work-body"><small>Healthcare · Cloud</small><h3>Clinic platform migration to AWS</h3><p>Moved a multi-clinic system off ageing servers with zero downtime and a 35% lower monthly bill.</p><ul class="tags"><li>AWS</li><li>Terraform</li><li>Docker</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>A multi-clinic patient system ran on two ageing on-site servers with manual backups and frequent slowdowns at peak hours.</p><h4>Solution</h4><p>We containerised the app, rebuilt the infrastructure in Terraform on AWS (ECS, RDS, S3), set up encrypted nightly backups, and cut over during a single Sunday-night window.</p><h4>Results</h4><ul class="case-results"><li>0 minutes downtime</li><li>−35% monthly hosting cost</li><li>99.95% uptime since launch</li></ul></details></div></article>
+        <article class="work reveal" data-cat="web"><div class="work-img"><img src="assets/img/edu.jpg" alt="Students studying together with laptops" loading="lazy"></div><div class="work-body"><small>Education · Web</small><h3>Learning management system</h3><p>Live classes, online tests and parent progress reports for 20,000 students across 40 schools.</p><ul class="tags"><li>React</li><li>Node.js</li><li>WebRTC</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>Schools were juggling video-call links, WhatsApp groups and paper tests, and parents had no view of progress.</p><h4>Solution</h4><p>A React web platform with built-in live classes, auto-graded tests, assignment uploads and a parent dashboard with weekly progress emails.</p><h4>Results</h4><ul class="case-results"><li>20,000 students</li><li>40 schools</li><li>3× more assignments submitted on time</li></ul></details></div></article>
+        <article class="work reveal" data-cat="mobile"><div class="work-img"><img src="assets/img/fitness.jpg" alt="Person training in a gym" loading="lazy"></div><div class="work-body"><small>Wellness · Mobile</small><h3>Fitness subscription app</h3><p>Workout plans, wearable sync and in-app subscriptions. 4.7★ average rating on Play Store.</p><ul class="tags"><li>Flutter</li><li>HealthKit</li><li>Stripe</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>A fitness coach was selling plans through PDFs and bank transfers, with no way to track results or renew subscriptions.</p><h4>Solution</h4><p>A Flutter app with guided workouts, Apple Health and Google Fit sync, progress photos and automatic monthly subscriptions.</p><h4>Results</h4><ul class="case-results"><li>4.7★ Play Store rating</li><li>18,000 downloads in year one</li><li>68% monthly renewal rate</li></ul></details></div></article>
+        <article class="work reveal" data-cat="web"><div class="work-img"><img src="assets/img/erp.jpg" alt="Analytics dashboard on a laptop screen" loading="lazy"></div><div class="work-body"><small>Manufacturing · Web</small><h3>Custom ERP &amp; reporting</h3><p>Purchase, production and dispatch in one place, with daily reports replacing 12 spreadsheets.</p><ul class="tags"><li>Next.js</li><li>PostgreSQL</li><li>Metabase</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>A manufacturer tracked purchase, production and dispatch in 12 shared spreadsheets, so numbers rarely matched.</p><h4>Solution</h4><p>A Next.js ERP covering purchase orders, production batches, stock and dispatch, with GST invoices and Tally export, plus a daily management dashboard.</p><h4>Results</h4><ul class="case-results"><li>12 spreadsheets retired</li><li>Month-end close: 5 days → 1</li><li>Real-time stock across 2 plants</li></ul></details></div></article>
+        <article class="work reveal" data-cat="ai"><div class="work-img"><img src="assets/img/security.jpg" alt="Person using a support chat on a laptop and phone" loading="lazy"></div><div class="work-body"><small>Services · AI</small><h3>Customer support assistant</h3><p>A chatbot trained on help docs that resolves 60% of questions before they reach a human.</p><ul class="tags"><li>OpenAI</li><li>LangChain</li><li>WhatsApp API</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>A service company’s small support team was answering the same questions all day on WhatsApp and email.</p><h4>Solution</h4><p>An AI assistant trained on the company’s help docs and order system, answering on WhatsApp and the website, and handing off to a human with full context when needed.</p><h4>Results</h4><ul class="case-results"><li>60% of chats resolved automatically</li><li>2 min average first reply, from 4 hrs</li><li>Available 24/7 in English, Hindi and Telugu</li></ul></details></div></article>
+        <article class="work reveal" data-cat="web"><div class="work-img"><img src="assets/img/realestate.jpg" alt="Model house and keys on a table" loading="lazy"></div><div class="work-body"><small>Real estate · Web</small><h3>Property listing &amp; lead portal</h3><p>Search, virtual tours and instant callback requests for a developer with 9 live projects.</p><ul class="tags"><li>Next.js</li><li>Mapbox</li><li>HubSpot</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>Leads arrived through scattered portals and phone calls, and sales teams lost track of follow-ups.</p><h4>Solution</h4><p>A fast, SEO-friendly property site with map search, 360° tours, EMI calculator and a lead inbox that assigns each enquiry to a salesperson automatically.</p><h4>Results</h4><ul class="case-results"><li>2.4× more qualified leads</li><li>First response time: 6 hrs → 15 min</li><li>Top-3 Google ranking for 40+ local searches</li></ul></details></div></article>
+        <article class="work reveal" data-cat="mobile"><div class="work-img"><img src="assets/img/food.jpg" alt="Plated restaurant dishes on a table" loading="lazy"></div><div class="work-body"><small>Food &amp; beverage · Mobile</small><h3>Restaurant ordering &amp; loyalty app</h3><p>Own-brand ordering for a 22-outlet restaurant chain, cutting aggregator commissions.</p><ul class="tags"><li>Flutter</li><li>Node.js</li><li>Razorpay</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>The chain paid 25–30% commission on every aggregator order and had no direct relationship with repeat customers.</p><h4>Solution</h4><p>A branded ordering app with table QR ordering, scheduled pickup, delivery tracking and a points-based loyalty programme tied to the POS.</p><h4>Results</h4><ul class="case-results"><li>38% of orders moved to own app</li><li>₹1.1 cr saved in commissions in year one</li><li>4.6★ App Store rating</li></ul></details></div></article>
+        <article class="work reveal" data-cat="web"><div class="work-img"><img src="assets/img/travel.jpg" alt="Aeroplane wing above the clouds" loading="lazy"></div><div class="work-body"><small>Travel · Web</small><h3>Tour booking engine</h3><p>Live availability, dynamic pricing and instant confirmation for a holiday operator.</p><ul class="tags"><li>React</li><li>Python</li><li>Amadeus API</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>Bookings were handled over email and spreadsheets, causing double-bookings in peak season.</p><h4>Solution</h4><p>A booking engine with live inventory, seasonal pricing rules, partial payments and automatic vouchers by email and WhatsApp.</p><h4>Results</h4><ul class="case-results"><li>0 double-bookings since launch</li><li>62% of bookings now fully self-serve</li><li>Peak-season staff hours halved</li></ul></details></div></article>
+        <article class="work reveal" data-cat="cloud"><div class="work-img"><img src="assets/img/payments.jpg" alt="Person paying online with a card on a laptop" loading="lazy"></div><div class="work-body"><small>Fintech · Cloud</small><h3>Payment gateway scaling</h3><p>Re-architected a payments backend to survive festival-sale traffic spikes.</p><ul class="tags"><li>AWS</li><li>Kubernetes</li><li>Kafka</li><li>Redis</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>Checkout slowed and timed out during sale events, losing transactions at the busiest moments.</p><h4>Solution</h4><p>We split the monolith into services on Kubernetes, added a Kafka queue for payment events, Redis caching and autoscaling with load tests at 10× normal traffic.</p><h4>Results</h4><ul class="case-results"><li>10× peak traffic handled</li><li>Checkout p95: 3.2s → 0.6s</li><li>99.99% uptime through sale season</li></ul></details></div></article>
+        <article class="work reveal" data-cat="ai"><div class="work-img"><img src="assets/img/agri.jpg" alt="Rows of young maize plants in a field" loading="lazy"></div><div class="work-body"><small>Agritech · AI</small><h3>Crop health advisory</h3><p>Photo-based crop disease detection and advice for farmers, in their own language.</p><ul class="tags"><li>Python</li><li>TensorFlow</li><li>Flutter</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>Farmers waited days for an agronomist visit to diagnose crop disease, by which time yields were already hit.</p><h4>Solution</h4><p>A mobile app where farmers photograph a leaf and get a diagnosis and treatment advice in Telugu, Hindi or English, with an agronomist review for uncertain cases.</p><h4>Results</h4><ul class="case-results"><li>91% diagnosis accuracy on 12 crops</li><li>Advice in under 10 seconds</li><li>25,000 farmers onboarded</li></ul></details></div></article>
+        <article class="work reveal" data-cat="ai"><div class="work-img"><img src="assets/img/analytics.jpg" alt="Analytics dashboard with charts on a screen" loading="lazy"></div><div class="work-body"><small>Retail · AI analytics</small><h3>Demand forecasting dashboard</h3><p>Sales forecasts per store and product so the right stock is in the right place.</p><ul class="tags"><li>Python</li><li>Prophet</li><li>Metabase</li><li>BigQuery</li></ul><details class="case-more"><summary>Read case study</summary><h4>Challenge</h4><p>Buyers ordered stock on gut feel, leading to both stock-outs of best-sellers and piles of dead stock.</p><h4>Solution</h4><p>A forecasting model trained on three years of sales, weather and festival calendars, feeding a dashboard with suggested reorder quantities per store.</p><h4>Results</h4><ul class="case-results"><li>−28% dead stock</li><li>−35% stock-outs on top 200 items</li><li>Weekly ordering time: 2 days → 3 hrs</li></ul></details></div></article>
+      </div>
+      <p class="note reveal">Client names are withheld under NDA. Full case studies are available on request.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="cta reveal">
+        <h2>Your project could be next.</h2>
+        <a href="contact.html" class="btn btn-primary">Start a project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="footer"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

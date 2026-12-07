@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T05:11:42.866Z",
+        "reason": "Claude triage: .industry tiles are full-bleed images with text inset 1.3rem via absolute positioning"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "services.html"
+        ],
+        "createdAt": "2026-12-07T05:11:43.831Z",
+        "reason": "Claude triage: .svc-row has 2.5-4rem padding above its border-bottom; static scan misreads it"
+      }
+    ]
+  }
+}
